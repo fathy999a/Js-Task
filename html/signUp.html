@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="../css/all.min.css" />
+    <link rel="stylesheet" href="../css/bootstrap.min.css" />
+    <link rel="stylesheet" href="../css/signUp.css" />
+  </head>
+
+  <body>
+    <section>
+      <div class="container pt-5 mt-5">
+        <div class="page-one w-75 mx-auto">
+          <h1 class="text-info mb-3">Smart Login System</h1>
+          <input
+            oninput="nameValidation()"
+            type="text"
+            name="Name:"
+            placeholder="Enter your Name"
+            class="form-control p-2 rounded bg-transparent text-white"
+            id="login-name"
+          />
+          <input
+            oninput="emailValidation()"
+            type="email"
+            name="Email:"
+            placeholder="Enter your Email"
+            class="form-control p-2 rounded bg-transparent text-white"
+            id="login-email"
+          />
+          <input
+            oninput="passwordValidation()"
+            type="password"
+            name="Password:"
+            placeholder="Enter your password"
+            class="form-control p-2 rounded bg-transparent text-white"
+            id="login-password"
+          />
+          <p class="text-danger d-none" id="email-message">
+            Email already exists
+          </p>
+          <p class="text-danger d-none" id="email-alert">Email not valid</p>
+          <p class="text-danger d-none" id="password-message">
+            Password must have uppercase + lowercase + number + special char,
+            min 8 chars
+          </p>
+          <p class="text-danger d-none" id="name-message">
+            Name must be at least 2 letters
+          </p>
+          <p class="text-success d-none" id="success-message">Success</p>
+          <button id="addUser" class="btn btn-outline-info w-100 p-2 my-3">
+            Sign Up
+          </button>
+          <p>You have an account? <a href="../index.html">Log in</a></p>
+        </div>
+      </div>
+    </section>
+
+    <script src="../js/signUp.js"></script>
+    <script src="../js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
